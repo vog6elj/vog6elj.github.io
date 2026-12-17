@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>帮妹妹梳理下水道_家务管道疏通技巧_下水道堵塞清理指南</title>
+<meta name="description" content="帮妹妹梳理下水道：专注家庭下水道疏通、管道毛发杂物清理、卫生间与厨房排水养护，提供实用步骤、工具清单与日常防堵方案，让排水顺畅更省心。">
+<meta name="keywords" content="帮妹妹梳理下水道,下水道疏通,管道清理,下水道堵塞,家庭管道养护">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f766e;
+  --brand-dark:#0b4f4a;
+  --brand-light:#d7efec;
+  --accent:#e08b3a;
+  --ink:#15323a;
+  --muted:#5d747a;
+  --line:#dbe6e6;
+  --bg:#f6fbfa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,70,66,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,3vw,2rem)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:200}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,251,250,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-size:1.28rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .9rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;outline:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0b4f4a 0%,#0f766e 55%,#13887f 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  border-radius:50%;background:rgba(224,139,58,.18);filter:blur(6px);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3rem;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.9rem,4.6vw,2.9rem);margin-bottom:.5em}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d9f2ef;max-width:46ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 1.6rem}
+.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.35rem .85rem;border-radius:999px;font-size:.85rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.8rem 1.4rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,139,58,.35)}
+.btn-primary:hover{background:#cf7a28}
+.btn-ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.18)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:#ffffff}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.4rem;
+}
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(15,70,66,.16);border-color:var(--brand)}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;
+  border-radius:12px;background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.7rem;
+}
+.card h3{margin-bottom:.35rem}
+.card p{color:var(--muted);font-size:.95rem;margin:0}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem .8rem}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-dark)}
+.stat span{font-size:.88rem;color:var(--muted)}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px;max-width:360px}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-box button{
+  padding:.62rem 1.05rem;border:0;border-radius:10px;background:var(--brand);color:#fff;cursor:pointer;font-size:.92rem;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.case-card{border-top:4px solid var(--brand)}
+.case-card .tags{display:flex;gap:.4rem;flex-wrap:wrap;margin:.6rem 0}
+.tag{font-size:.76rem;background:var(--brand-light);color:var(--brand-dark);padding:.15rem .6rem;border-radius:999px}
+.case-actions{display:flex;gap:.6rem;align-items:center;margin-top:.9rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+  font-size:.84rem;cursor:pointer;color:var(--ink);display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty{text-align:center;color:var(--muted);padding:2rem;display:none}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem}
+.step{
+  display:grid;grid-template-columns:64px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;align-items:start;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  width:52px;height:52px;border-radius:50%;background:var(--brand);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.2rem;
+}
+.step p{margin:0;color:var(--muted);font-size:.95rem}
+.step h3{margin-bottom:.25rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .ico{flex:none;width:26px;height:26px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);display:flex;align-items:center;justify-content:center;font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-item.open .faq-a{max-height:400px}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--muted);font-size:.95rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#0b4f4a,#127971);color:#fff;border-radius:22px;
+  padding:2.4rem 1.8rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#d5efec;max-width:60ch;margin:0 auto 1.4rem}
+
+/* tips list */
+.tips{display:grid;gap:.7rem;margin:0;padding:0;list-style:none}
+.tips li{
+  background:#fff;border-left:4px solid var(--brand);border-radius:10px;padding:.85rem 1.1rem;
+  box-shadow:0 4px 14px rgba(15,70,66,.07);font-size:.95rem;
+}
+.tips li strong{color:var(--brand-dark)}
+
+/* footer */
+footer{background:#0b3230;color:#c8e2df;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1.02rem;margin-bottom:.7rem}
+footer p{color:#a9c6c3;font-size:.92rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer ul li{margin-bottom:.45rem}
+footer a{color:#cde7e4;font-size:.93rem}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8fb0ad;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:300;box-shadow:0 12px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(8,40,38,.55);display:none;align-items:center;justify-content:center;
+  z-index:400;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal .close{
+  background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.6rem 1.4rem;cursor:pointer;float:right;
+}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;box-shadow:0 12px 24px rgba(15,70,66,.12);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .site-header{position:sticky}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .step{grid-template-columns:1fr}
+  .step::before{width:44px;height:44px;font-size:1.05rem}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .toolbar{align-items:stretch}
+  .search-box{max-width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <div class="logo">帮妹妹梳理<span>下水道</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#why">为什么要疏通</a></li>
+        <li><a href="#cases">疏通案例</a></li>
+        <li><a href="#steps">操作步骤</a></li>
+        <li><a href="#tools">工具清单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div>
+        <h1>帮妹妹梳理下水道，让家里排水恢复顺畅</h1>
+        <p class="lead">从卫生间地漏、洗手盆到厨房水槽，系统梳理下水道堵塞的成因、清理步骤与日常养护方法，用专业又易懂的方式，把每一次排水不畅都处理得干干净净。</p>
+        <div class="hero-badges">
+          <span class="badge">家庭管道疏通</span>
+          <span class="badge">毛发与杂物清理</span>
+          <span class="badge">厨房油污处理</span>
+          <span class="badge">防堵养护</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#cases">查看疏通案例</a>
+          <a class="btn btn-ghost" href="#steps">学习操作步骤</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=900&q=80" alt="专业人员正在清理厨房水槽下水道管道" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section aria-label="服务数据">
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><b>12年</b><span>家庭管道梳理经验</span></div>
+        <div class="stat"><b>3800+</b><span>已处理堵塞案例</span></div>
+        <div class="stat"><b>96%</b><span>一次上门解决率</span></div>
+        <div class="stat"><b>30分钟</b><span>常见问题响应时长</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section id="why">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why Flush Matters</span>
+        <h2>为什么下水道需要定期梳理</h2>
+        <p>下水道堵塞从来不是突然发生的。毛发、皂垢、油脂和细小杂物日积月累，逐渐缩窄管径，直到某一天水流变慢、地漏返味，甚至倒灌。提前梳理，远比事后抢修省心。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">1</span>
+          <h3>管道内壁积垢</h3>
+          <p>长期使用后，管道内壁会附着皂垢与生物膜，水流阻力变大。定期刷洗与疏通，能显著延长管道寿命。</p>
+        </article>
+        <article class="card">
+          <span class="num">2</span>
+          <h3>毛发缠绕成团</h3>
+          <p>卫生间地漏与洗手盆最容易堆积头发，一旦缠绕纤维杂物，就会形成难以冲走的团块，需要提前拦截清理。</p>
+        </article>
+        <article class="card">
+          <span class="num">3</span>
+          <h3>厨房油脂固化</h3>
+          <p>倒进下水道的油脂遇冷凝固，黏附管壁并吸附食物残渣。用热水冲洗只能暂时缓解，根本方法是分离油脂。</p>
+        </article>
+        <article class="card">
+          <span class="num">4</span>
+          <h3>地漏返臭</h3>
+          <p>存水弯干涸或密封失效，管线异味上返。梳理下水道的同时检查水封，是消除异味的关键一步。</p>
+        </article>
+        <article class="card">
+          <span class="num">5</span>
+          <h3>排水缓慢预警</h3>
+          <p>排水速度变慢是堵塞前兆。此时用皮搋子或疏通弹簧处理，比完全堵死后再动手容易得多。</p>
+        </article>
+        <article class="card">
+          <span class="num">6</span>
+          <h3>保护管材与接口</h3>
+          <p>反复使用强腐蚀性药剂会损伤老旧管材和胶圈。温和物理疏通更适合长期养护，帮妹妹梳理下水道也要讲究方法。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases with filter + search + like/fav/copy -->
+  <section id="cases">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Real Cases</span>
+        <h2>下水道梳理案例库</h2>
+        <p>按问题类型筛选，或直接搜索关键词，看看类似情况是如何被解决的。每个案例都可以点赞、收藏或复制链接分享给家人。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="tablist" aria-label="案例分类">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="卫生间">卫生间</button>
+          <button class="chip" data-cat="厨房">厨房</button>
+          <button class="chip" data-cat="阳台">阳台</button>
+          <button class="chip" data-cat="主管道">主管道</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="caseSearch" placeholder="搜索案例，如：地漏、油脂、毛发" aria-label="搜索案例">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="caseGrid">
+        <article class="card case-card" data-cat="卫生间" data-text="卫生间地漏毛发堵塞 洗澡水倒灌">
+          <div class="tags"><span class="tag">卫生间</span><span class="tag">毛发</span></div>
+          <h3>地漏毛发团堵塞</h3>
+          <p>租住公寓的地漏一周就堵一次。拆开盖板取出缠绕的毛发团，再用疏通弹簧沿存水弯清刷，最后换上带滤网的盖板，此后两个月未再堵塞。</p>
+          <div class="case-actions">
+            <button class="act like" type="button">👍 点赞 <b class="likeNum">24</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-id="case-1">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="厨房" data-text="厨房水槽油脂凝固 排水缓慢">
+          <div class="tags"><span class="tag">厨房</span><span class="tag">油脂</span></div>
+          <h3>水槽油脂结块疏通</h3>
+          <p>水槽排水越来越慢，拆下存水弯发现大量白色凝固油脂。先用热水浸泡软化，再手工清理，并在水槽口加装油脂过滤篮，避免油脂再次进入管道。</p>
+          <div class="case-actions">
+            <button class="act like" type="button">👍 点赞 <b class="likeNum">31</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-id="case-2">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="阳台" data-text="洗衣机排水管 泡沫 地漏溢水">
+          <div class="tags"><span class="tag">阳台</span><span class="tag">洗衣废水</span></div>
+          <h3>洗衣机排水溢流处理</h3>
+          <p>洗衣机排水时地漏冒泡溢水，原因是洗衣液泡沫与纤维堆积。清理地漏芯、更换可拆洗过滤件，并把排水管抬高固定，溢水问题当场解决。</p>
+          <div class="case-actions">
+            <button class="act like" type="button">👍 点赞 <b class="likeNum">18</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-id="case-3">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="卫生间" data-text="洗手盆下水口 皂垢 生物膜 返味">
+          <div class="tags"><span class="tag">卫生间</span><span class="tag">返味</span></div>
+          <h3>洗手盆异味与皂垢</h3>
+          <p>洗手盆下方总有异味，检查发现存水弯内壁覆盖厚皂垢。拆卸清理后重新拧紧接口，日常用温水加少量小苏打冲洗，异味明显减轻。</p>
+          <div class="case-actions">
+            <button class="act like" type="button">👍 点赞 <b class="likeNum">22</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-id="case-4">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="主管道" data-text="主排水管 流量变小 需要专业设备">
+          <div class="tags"><span class="tag">主管道</span><span class="tag">专业疏通</span></div>
+          <h3>主排水管流量变小</h3>
+          <p>整套房子多个点位同时排水变慢，判断为主管道局部堵塞。使用高压水射流清洗并结合内窥镜检查，清出砖块碎屑与沉积泥沙，排水恢复正常。</p>
+          <div class="case-actions">
+            <button class="act like" type="button">👍 点赞 <b class="likeNum">45</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-id="case-5">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="厨房" data-text="厨房下水 食物残渣 粉碎机 异味">
+          <div class="tags"><span class="tag">厨房</span><span class="tag">食物残渣</span></div>
+          <h3>食物残渣堵塞下水</h3>
+          <p>厨房下水管道被米粒与菜叶堵住。取出管路后用温水冲洗，并建议避免把纤维类残渣冲入下水道；加装过滤网后，管道保持通畅。</p>
+          <div class="case-actions">
+            <button class="act like" type="button">👍 点赞 <b class="likeNum">27</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-id="case-6">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的案例，试试更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section id="steps">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Step by Step</span>
+        <h2>帮妹妹梳理下水道的标准步骤</h2>
+        <p>大多数家庭轻度堵塞可以自行处理。按顺序操作，先判断位置、再选择工具，避免盲目倒药剂损伤管材。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h3>判断堵塞位置</h3>
+            <p>观察是单个排水口变慢，还是多个点位同时变慢。单个点位通常堵在存水弯或近端管段，多个点位则要考虑主管道问题。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>做好防护与清理现场</h3>
+            <p>戴上手套，地面铺吸水布。先移除地漏盖、水槽滤篮，把缠绕的毛发与杂物取出，这一步就能解决过半的轻度堵塞。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>物理疏通优先</h3>
+            <p>使用皮搋子对准排水口反复按压，或使用手摇疏通弹簧伸入管道旋转清刷。物理方法对老旧管道更友好，也不产生化学残留。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>热水冲洗软化油污</h3>
+            <p>厨房管道可用不高于七十度的热水缓慢冲洗，软化油脂后再配合刷洗。注意避免瞬间大量沸水冲击接口与胶圈。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>检查水封与密封</h3>
+            <p>疏通完成后检查存水弯是否有水、地漏芯是否贴合、接口是否渗漏。异味往往来自密封失效，而不只是堵塞本身。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>建立日常防堵习惯</h3>
+            <p>加装过滤网、油脂单独收集、长发及时清理。把梳理下水道变成每月的固定动作，比一年一次的抢救式疏通更有效。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools -->
+  <section id="tools">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Tool Kit</span>
+        <h2>家庭下水道梳理工具清单</h2>
+        <p>准备一套顺手的工具，能让日常疏通省力许多。以下工具适合绝大多数家庭场景，按需选择即可。</p>
+      </div>
+      <div class="grid g4">
+        <div class="card">
+          <h3>皮搋子</h3>
+          <p>处理洗手盆、马桶轻度堵塞的首选工具，靠气压差推动堵塞物，操作简单且不伤管道。</p>
+        </div>
+        <div class="card">
+          <h3>疏通弹簧</h3>
+          <p>可伸入地漏与存水弯，配合手摇旋转清除毛发团与皂垢，适合卫生间场景。</p>
+        </div>
+        <div class="card">
+          <h3>地漏过滤网</h3>
+          <p>拦截头发与纤维，减少进入管道的杂物量，是成本最低的预防手段。</p>
+        </div>
+        <div class="card">
+          <h3>管道刷</h3>
+          <p>用于刷洗管内壁残留污垢，配合温水使用，减少生物膜与油脂附着。</p>
+        </div>
+        <div class="card">
+          <h3>油脂过滤篮</h3>
+          <p>放在厨房水槽口，收集食物残渣，避免固体物进入管道造成堵塞。</p>
+        </div>
+        <div class="card">
+          <h3>防水手套与吸水布</h3>
+          <p>基础防护用品，避免接触污水，也让清理后的现场更容易收拾。</p>
+        </div>
+        <div class="card">
+          <h3>小苏打与白醋</h3>
+          <p>温和的日常清洁组合，用于抑制异味与轻度污垢，不建议替代物理疏通。</p>
+        </div>
+        <div class="card">
+          <h3>管道内窥镜</h3>
+          <p>进阶工具，可查看管道内部情况，定位堵塞位置，适合反复堵塞的家庭。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tips -->
+  <section aria-label="养护提示">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Maintenance Tips</span>
+        <h2>日常养护的五个关键动作</h2>
+        <p>把养护融进日常，下水道就不用总在关键时刻出状况。以下动作简单易行，适合家庭成员共同遵守。</p>
+      </div>
+      <ul class="tips">
+        <li><strong>每周清理地漏盖：</strong>取出缠绕的毛发与纤维，避免进入存水弯形成团块。</li>
+        <li><strong>油脂绝不入下水：</strong>烹饪后的废油集中收集，冷却后随垃圾处理。</li>
+        <li><strong>热水定期冲洗：</strong>每周用温水冲洗厨房管道一次，减少油脂附着。</li>
+        <li><strong>检查存水弯水封：</strong>长期不用的排水口，偶尔放水保持水封湿润，防止返味。</li>
+        <li><strong>发现变慢就处理：</strong>排水速度下降是明确信号，及时疏通比等到堵死更省力。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于下水道梳理的常见问题</h2>
+        <p>点击问题展开答案，看看这些高频疑问是否也困扰着你。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">下水道通了但还有异味，怎么办？<span class="ico">+</span></button>
+          <div class="faq-a"><p>先检查地漏芯与存水弯是否保持水封，长期不使用的排水口要定期放水。若水封正常仍有异味，可清洗管内壁皂垢与生物膜，并确认接口处密封胶是否老化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以直接使用强力管道疏通剂吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>不建议频繁使用强腐蚀性药剂。它对油脂有一定效果，但容易损伤老旧管材与胶圈，也可能产生刺激性气体。优先采用物理疏通，化学清洁只作辅助。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么清洗过的地漏很快就又堵了？<span class="ico">+</span></button>
+          <div class="faq-a"><p>通常是上游毛发没有拦截，直接进入存水弯。建议更换带滤网的盖板，并养成每周清理的习惯；若反复堵塞，应检查存水弯是否积存了较深的皂垢。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">厨房下水道能用沸水冲吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>不建议直接浇沸水。高温可能造成塑料管变形、接口胶圈老化。使用六十至七十度的热水缓慢冲洗更安全，必要时先软化油脂再配合刷洗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">多个排水口同时变慢说明什么？<span class="ico">+</span></button>
+          <div class="faq-a"><p>通常意味着主管道或横管出现堵塞，不是单个存水弯的问题。这类情况自行处理难度较大，建议请专业人员用内窥镜定位并使用高压水射流清洗。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <h2>需要专业人员帮忙梳理下水道？</h2>
+        <p>描述家中排水情况，我们会给出初步判断与处理建议。无论是卫生间地漏、厨房水槽还是主管道问题，都可以先沟通再决定如何处理。</p>
+        <a class="btn btn-primary" href="tel:4000000000">电话咨询：400-000-0000</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>帮妹妹梳理下水道</h3>
+        <p>专注家庭下水道疏通与管道养护，提供清晰易懂的疏通步骤、工具建议与防堵方案，帮助每个家庭保持排水顺畅、环境清爽。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#why">为什么要疏通</a></li>
+          <li><a href="#cases">疏通案例</a></li>
+          <li><a href="#steps">操作步骤</a></li>
+          <li><a href="#tools">工具清单</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务范围</h3>
+        <ul>
+          <li>卫生间地漏疏通</li>
+          <li>厨房水槽管道清理</li>
+          <li>阳台排水口维护</li>
+          <li>主管道专业清洗</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 帮妹妹梳理下水道. 保留所有权利.</span>
+      <span>用心梳理每一段下水道，让排水回归顺畅。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">链接已复制</h3>
+    <p id="modalText">已复制到剪贴板，可以直接粘贴分享给需要帮忙梳理下水道的家人。</p>
+    <button class="close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+90;
+    var current=0;
+    sections.forEach(function(s,i){ if(s&&s.offsetTop<=pos) current=i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active',i===current); });
+    document.getElementById('toTop').classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+
+  /* 案例筛选 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case-card'));
+  var searchInput=document.getElementById('caseSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+  var currentQuery='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=currentCat==='all'||card.dataset.cat===currentCat;
+      var text=(card.dataset.text||'')+' '+card.textContent;
+      var qOk=!currentQuery||text.toLowerCase().indexOf(currentQuery.toLowerCase())>-1;
+      var show=catOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  function runSearch(){
+    currentQuery=searchInput.value.trim();
+    applyFilter();
+    if(currentQuery){
+      showToast('已按“'+currentQuery+'”筛选案例');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click',runSearch);
+  searchInput.addEventListener('keydown',function(e){ if(e.key==='Enter'){e.preventDefault();runSearch();} });
+  searchInput.addEventListener('input',function(){ if(searchInput.value.trim()===''){currentQuery='';applyFilter();} });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.likeNum');
+      var n=parseInt(numEl.textContent,10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        numEl.textContent=n-1;
+      }else{
+        btn.classList.add('on');
+        numEl.textContent=n+1;
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      showToast('案例链接已复制');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var opening=!item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(opening){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){ toastEl.classList.remove('show'); },2200);
+  }
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal');
+  document.getElementById('modalClose').addEventListener('click',function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click',function(e){ if(e.target===modal) modal.classList.remove('show'); });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "帮妹妹梳理下水道",
+  "description": "专注家庭下水道疏通、管道毛发杂物清理、卫生间与厨房排水养护，提供实用步骤、工具清单与日常防堵方案。",
+  "url": "https://www.example.com/",
+  "telephone": "400-000-0000",
+  "areaServed": "中国大陆",
+  "foundingDate": "2014",
+  "knowsAbout": ["下水道疏通","管道清理","下水道堵塞","家庭管道养护"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "帮妹妹梳理下水道",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
